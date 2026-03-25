@@ -23,7 +23,7 @@ Lint behavior is configured through two optional files that are merged together,
 
 ### Project config
 
-`.terranoodle.yml` — terranoodle walks up from the lint directory to find it.
+`.terranoodle.yml` — `terranoodle` walks up from the lint directory to find it.
 
 ### Global config
 

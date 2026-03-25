@@ -1,4 +1,4 @@
-terranoodle is a unified CLI for managing Terragrunt and Terraform infrastructure. It consolidates stack generation, configuration linting, and state management into a single binary.
+`terranoodle` is a unified CLI for managing Terragrunt and Terraform infrastructure. It consolidates stack generation, configuration linting, and state management into a single binary.
 
 ## Commands
 

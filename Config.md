@@ -1,6 +1,6 @@
 # Config
 
-Manage terranoodle configuration.
+Manage `terranoodle` configuration.
 
 ## config get
 
