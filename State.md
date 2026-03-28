@@ -71,3 +71,37 @@ terranoodle state scaffold [flags]
 | `--dir` | | Working directory (default: current directory) |
 | `--output` | `-o` | Write to file instead of stdout |
 | `--fetch-registry` | | Fetch import ID formats from provider docs |
+| `--save` | | Save type templates to central scaffold state |
+
+### Central scaffold state
+
+Known ID templates are stored centrally at `~/.config/terranoodle/scaffold/state/<name>.yml` and automatically pre-fill scaffold output. The `--save` flag persists new templates back to central state for future use.
+
+### Profile configuration
+
+Configure scaffold state routing per profile:
+
+```yaml
+profiles:
+  gcp:
+    scaffold:
+      state: gcp
+      providers: [google]
+```
+
+Or via CLI:
+
+```bash
+terranoodle config set --profile gcp scaffold.state gcp
+terranoodle config set --profile gcp scaffold.providers google
+```
+
+### Workflow example
+
+```bash
+# First time: scaffold + fetch + save
+terranoodle state scaffold --fetch-registry --save
+
+# Subsequent: pre-filled from central state
+terranoodle state scaffold -o config.yaml
+```
